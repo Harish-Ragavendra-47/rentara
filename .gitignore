@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build & test artifacts
+dist/
+.tmp-test/
+*.tsbuildinfo
+
+# Local environment secrets
+.env
+.env.local
+.env.*.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
